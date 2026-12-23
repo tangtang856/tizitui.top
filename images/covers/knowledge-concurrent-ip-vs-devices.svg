@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#f8fafc"/>
+  <rect x="28" y="28" width="744" height="394" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#0f766e"/>
+  <rect x="68" y="64" width="90" height="30" fill="#0f766e"/>
+  <text x="113" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">知识库</text>
+  <text x="172" y="84" fill="#64748b" font-family="monospace" font-size="13" font-weight="700">计费常识</text>
+  <text x="68" y="198" fill="#0f172a" font-family="sans-serif" font-size="28" font-weight="800">在线设备数限制与同时在线 I</text>
+  <text x="68" y="238" fill="#0f172a" font-family="sans-serif" font-size="28" font-weight="800">P 数限制的区别</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#0f172a" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#64748b" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.004</text>
+  <text x="68" y="352" fill="#0f766e" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <clipPath id="cp"><rect x="505" y="55" width="240" height="340"/></clipPath><g clip-path="url(#cp)"><line x1="485" y1="395" x2="580" y2="55" stroke="#0f766e" stroke-width="16" opacity="0.85"/><line x1="513" y1="395" x2="608" y2="55" stroke="#0f172a" stroke-width="9" opacity="0.32"/><line x1="541" y1="395" x2="636" y2="55" stroke="#0f172a" stroke-width="18" opacity="0.31"/><line x1="569" y1="395" x2="664" y2="55" stroke="#0f766e" stroke-width="16" opacity="0.85"/><line x1="597" y1="395" x2="692" y2="55" stroke="#0f172a" stroke-width="16" opacity="0.24"/><line x1="625" y1="395" x2="720" y2="55" stroke="#0f172a" stroke-width="8" opacity="0.32"/><line x1="653" y1="395" x2="748" y2="55" stroke="#0f766e" stroke-width="11" opacity="0.85"/><line x1="681" y1="395" x2="776" y2="55" stroke="#0f172a" stroke-width="14" opacity="0.23"/><line x1="709" y1="395" x2="804" y2="55" stroke="#0f172a" stroke-width="9" opacity="0.36"/></g>
+</svg>

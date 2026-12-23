@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#0f172a"/>
+  <rect x="28" y="28" width="744" height="394" fill="#1e293b" stroke="#f8fafc" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#38bdf8"/>
+  <rect x="68" y="64" width="90" height="30" fill="#38bdf8"/>
+  <text x="113" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">知识库</text>
+  <text x="172" y="84" fill="#94a3b8" font-family="monospace" font-size="13" font-weight="700">客户端常识</text>
+  <text x="68" y="198" fill="#f8fafc" font-family="sans-serif" font-size="28" font-weight="800">规则模式、全局模式与直连模式</text>
+  <text x="68" y="238" fill="#f8fafc" font-family="sans-serif" font-size="28" font-weight="800">：日常应该怎么选</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#f8fafc" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#94a3b8" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.014</text>
+  <text x="68" y="352" fill="#38bdf8" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <line x1="692" y1="288" x2="722" y2="116" stroke="#7dd3fc" stroke-width="2" opacity="0.45"/><line x1="692" y1="288" x2="602" y2="96" stroke="#f8fafc" stroke-width="1" opacity="0.22"/><line x1="722" y1="116" x2="602" y2="96" stroke="#7dd3fc" stroke-width="2" opacity="0.45"/><line x1="722" y1="116" x2="672" y2="104" stroke="#f8fafc" stroke-width="1" opacity="0.22"/><line x1="661" y1="120" x2="602" y2="96" stroke="#7dd3fc" stroke-width="2" opacity="0.45"/><line x1="661" y1="120" x2="667" y2="323" stroke="#f8fafc" stroke-width="1" opacity="0.22"/><line x1="602" y1="96" x2="667" y2="323" stroke="#7dd3fc" stroke-width="2" opacity="0.45"/><line x1="602" y1="96" x2="692" y2="288" stroke="#f8fafc" stroke-width="1" opacity="0.22"/><line x1="672" y1="104" x2="692" y2="288" stroke="#7dd3fc" stroke-width="2" opacity="0.45"/><line x1="672" y1="104" x2="722" y2="116" stroke="#f8fafc" stroke-width="1" opacity="0.22"/><line x1="667" y1="323" x2="722" y2="116" stroke="#7dd3fc" stroke-width="2" opacity="0.45"/><line x1="667" y1="323" x2="661" y2="120" stroke="#f8fafc" stroke-width="1" opacity="0.22"/><circle cx="692" cy="288" r="13" fill="#38bdf8"/><circle cx="722" cy="116" r="11" fill="#f8fafc"/><circle cx="661" cy="120" r="8" fill="#38bdf8"/><circle cx="602" cy="96" r="8" fill="#f8fafc"/><circle cx="672" cy="104" r="11" fill="#38bdf8"/><circle cx="667" cy="323" r="6" fill="#f8fafc"/>
+</svg>

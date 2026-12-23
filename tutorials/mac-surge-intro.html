@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>macOS Surge 新手入门：配置导入与策略组使用 | 梯子推荐</title>
+  <meta name="description" content="手把手讲解「macOS Surge 新手入门：配置导入与策略组使用」，包含准备事项、分步配置流程与常见连接异常排查清单。">
+  <link rel="canonical" href="https://tizitui.top/tutorials/mac-surge-intro.html">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:site_name" content="梯子推荐">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="macOS Surge 新手入门：配置导入与策略组使用 | 梯子推荐">
+  <meta property="og:description" content="手把手讲解「macOS Surge 新手入门：配置导入与策略组使用」，包含准备事项、分步配置流程与常见连接异常排查清单。">
+  <meta property="og:url" content="https://tizitui.top/tutorials/mac-surge-intro.html">
+  <meta property="og:image" content="https://tizitui.top/images/covers/tutorials-mac-surge-intro.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="macOS Surge 新手入门：配置导入与策略组使用 | 梯子推荐">
+  <meta name="twitter:description" content="手把手讲解「macOS Surge 新手入门：配置导入与策略组使用」，包含准备事项、分步配置流程与常见连接异常排查清单。">
+  <meta name="twitter:image" content="https://tizitui.top/images/covers/tutorials-mac-surge-intro.svg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tizitui.top/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://tizitui.top/tutorials/"},{"@type":"ListItem","position":3,"name":"macOS Surge 新手入门：配置导入与策略组使用","item":"https://tizitui.top/tutorials/mac-surge-intro.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"macOS Surge 新手入门：配置导入与策略组使用","description":"手把手讲解「macOS Surge 新手入门：配置导入与策略组使用」，包含准备事项、分步配置流程与常见连接异常排查清单。","datePublished":"2027-12-10","dateModified":"2027-12-17","author":{"@type":"Organization","name":"梯子推荐编辑部","url":"https://tizitui.top"},"inLanguage":"zh-CN"}</script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到正文</a>
+
+  <div class="press-top">
+    <div class="container press-top-inner">
+      <span>TIZITUI.TOP · ISSUE 2027.12</span>
+      <span class="press-top-links"><button type="button" class="press-contact-btn" data-open-contact>联络我们</button> <a href="../search/index.html">站内搜索</a> / <a href="../tags/index.html">标签索引</a> / <a href="../about/index.html">关于本站</a></span>
+    </div>
+  </div>
+
+  <header class="press-masthead">
+    <div class="container">
+      <a class="press-brand" href="../index.html" aria-label="梯子推荐 首页">
+        <span class="press-title">梯子推荐</span>
+        <span class="press-sub">Airport Nodes &amp; Practical Guides</span>
+      </a>
+    </div>
+  </header>
+
+  <nav class="press-nav-bar" aria-label="主导航">
+    <div class="container press-nav-inner">
+      <a class="press-nav-link" href="../index.html">首页</a>
+      <a class="press-nav-link" href="../recommend/index.html">机场推荐</a>
+      <a class="press-nav-link" href="../ranking/index.html">机场排行</a>
+      <a class="press-nav-link" href="../reviews/index.html">机场测评</a>
+      <a class="press-nav-link" href="../knowledge/index.html">知识库</a>
+      <a class="press-nav-link active" href="../tutorials/index.html" aria-current="page">使用教程</a>
+      <a class="press-nav-link" href="../blog/index.html">博客文章</a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" id="menu-toggle">栏目菜单</button>
+    </div>
+    <div class="mobile-drawer" id="mobile-drawer">
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../recommend/index.html">机场推荐</a></li>
+        <li><a href="../ranking/index.html">机场排行</a></li>
+        <li><a href="../reviews/index.html">机场测评</a></li>
+        <li><a href="../knowledge/index.html">知识库</a></li>
+        <li><a class="active" aria-current="page" href="../tutorials/index.html">使用教程</a></li>
+        <li><a href="../blog/index.html">博客文章</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <div class="container">
+      <div class="article-shell">
+        <article class="article-sheet">
+          <header class="article-header">
+            <div class="card-meta">
+              <a class="badge" href="index.html">使用教程</a>
+              <span class="badge">macOS 教程</span>
+            </div>
+            <h1>macOS Surge 新手入门：配置导入与策略组使用</h1>
+            <p class="article-summary">面向新手的「macOS Surge 新手入门：配置导入与策略组使用」实操步骤与常见故障排查清单。</p>
+            <div class="article-meta">
+              <span>作者：梯子推荐编辑部</span>
+              <span>发布：2027-12-10</span>
+              <span>更新：2027-12-17</span>
+              <span>阅读：7 分钟</span>
+            </div>
+          </header>
+
+          <details class="inline-toc" open>
+            <summary>本文目录</summary>
+            <ul>
+              <li><a href="#intro">导读说明</a></li>
+              <li><a href="#steps">详细操作步骤</a></li>
+              <li><a href="#check">常见问题与排查清单</a></li>
+              <li><a href="#summary">总结与下一步</a></li>
+            </ul>
+          </details>
+
+          <figure class="article-figure">
+            <img src="../images/covers/tutorials-mac-surge-intro.svg" alt="macOS Surge 新手入门：配置导入与策略组使用 示意图" width="800" height="450" loading="lazy" decoding="async">
+          </figure>
+
+          <div class="prose">
+            <h2 id="intro">导读说明</h2>
+            <p>本文面向希望快速上手 <strong>Surge</strong> 的普通读者，整理了一套清晰、可直接照做的步骤。开始操作前，请先确认你已从机场后台拿到正确的订阅地址，并确保设备系统时间已开启自动校准。</p>
+            <h2 id="steps">详细操作步骤</h2>
+<ol>
+  <li><strong>获取并核对订阅链接</strong>：登录服务商用户面板，复制与你当前客户端格式匹配的订阅地址（如 Clash/Mihomo、Shadowrocket 或通用链接）。</li>
+  <li><strong>关闭冲突软件</strong>：操作前退出其他正在运行的代理工具或企业 VPN，避免本地端口冲突导致连接异常。</li>
+  <li><strong>导入并更新订阅</strong>：在客户端「订阅 / Profiles」页面粘贴链接并导入，首次导入后建议手动点击一次更新确认节点列表拉取完整。</li>
+  <li><strong>选择规则模式与合适节点</strong>：日常保持 <strong>规则（Rule / 配置）模式</strong>，先做一次延迟测试，再挑选香港、台湾、日本、新加坡等稳定低延迟节点。</li>
+  <li><strong>开启代理并验证</strong>：开启系统代理或连接开关后，分别打开一个国内网站和一个海外常用站点，确认分流是否正常生效。</li>
+</ol>
+            <h2 id="check">常见问题与排查清单</h2>
+<table>
+  <thead><tr><th>常见现象</th><th>排查方向</th><th>处理建议</th></tr></thead>
+  <tbody>
+    <tr><td>订阅导入失败</td><td>链接复制不全或域名被拦截</td><td>重新复制并检查网络，或向后台获取备用订阅地址</td></tr>
+    <tr><td>节点显示全部超时</td><td>本地时间偏差 / 套餐过期</td><td>开启系统自动对时，核对账户剩余流量与有效期</td></tr>
+    <tr><td>国内网站打不开</td><td>误开全局模式或残留系统代理</td><td>切回规则模式，退出前记得关闭系统代理开关</td></tr>
+  </tbody>
+</table>
+            <h2 id="summary">总结与下一步</h2>
+
+<p>整理得当的节点方案配合清晰的规则分流，通常能显著提升日常访问与办公体验。如果你想继续了解具体的套餐参数和最新优惠信息，建议前往 <a href="../recommend/index.html">机场推荐</a> 与 <a href="../ranking/index.html">机场排行</a> 对比查阅。</p>
+          </div>
+
+          <div class="tag-list">
+            <span class="muted text-sm">标签：</span>
+            <a class="tag-pill" href="../search/index.html?q=Surge">Surge</a>
+            <a class="tag-pill" href="../search/index.html?q=macOS">macOS</a>
+          </div>
+        
+          <!-- AUTO-INTERNAL-NAV-START -->
+          <nav class="article-pager" aria-label="上一篇与下一篇文章">
+            <a class="pager-card prev" href="mac-menu-bar-tips.html" rel="prev">
+              <span class="pager-label">← 上一篇（17/30）</span>
+              <span class="pager-title">macOS 菜单栏快速切换节点、模式与测速小技巧</span>
+            </a>
+            <a class="pager-card next" href="mac-terminal-proxy.html" rel="next">
+              <span class="pager-label">下一篇（19/30） →</span>
+              <span class="pager-title">macOS 终端（Terminal / Git）临时与永久代理设置</span>
+            </a>
+          </nav>
+
+          <section class="related-box" aria-label="相关推荐与延伸阅读">
+            <h2><span>推荐继续阅读</span><a href="index.html">返回使用教程列表 →</a></h2>
+            <ul class="related-grid">
+              <li><a href="router-openwrt-overview.html">OpenWrt 软路由透明代理入门思路与常见插件对比</a><span>使用教程 · 路由器教程</span></li>
+              <li><a href="rule-custom-direct.html">如何把常用国内网站加入直连白名单，避免误走节点</a><span>使用教程 · 规则与排查</span></li>
+              <li><a href="../knowledge/bgp-multi-line-entry.html">什么是 BGP 多线入口？为什么能同时兼容电信联通移动</a><span>知识库 · 推荐延伸</span></li>
+              <li><a href="../reviews/breezenet-review.html">微风网络 Breezenet 深度评测：¥8/月 200GB IEPL/IPLC 套餐与节点表现</a><span>机场测评 · 热门参考</span></li>
+            </ul>
+            <div class="quick-hub">
+              <span class="muted">快捷跳转：</span>
+              <a class="btn btn-ghost btn-sm" href="../recommend/index.html">机场推荐（16家）</a>
+              <a class="btn btn-ghost btn-sm" href="../ranking/index.html">机场排行表</a>
+              <a class="btn btn-ghost btn-sm" href="../reviews/index.html">机场测评</a>
+              <a class="btn btn-ghost btn-sm" href="../knowledge/index.html">知识库</a>
+              <a class="btn btn-ghost btn-sm" href="../tutorials/index.html">使用教程</a>
+              <a class="btn btn-ghost btn-sm" href="../blog/index.html">博客文章</a>
+            </div>
+          </section>
+          <!-- AUTO-INTERNAL-NAV-END -->
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <span>© 2027 梯子推荐（tizitui.top） · 极简报刊静态版</span>
+      <div class="footer-links">
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../ranking/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../knowledge/index.html">知识库</a>
+        <a href="../tutorials/index.html">使用教程</a>
+        <a href="../contact/index.html">联系</a>
+        <a href="../privacy/index.html">隐私说明</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#fff7ed"/>
+  <rect x="28" y="28" width="744" height="394" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#c2410c"/>
+  <rect x="68" y="64" width="112" height="30" fill="#c2410c"/>
+  <text x="124" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">使用教程</text>
+  <text x="194" y="84" fill="#78716c" font-family="monospace" font-size="13" font-weight="700">macOS 教程</text>
+  <text x="68" y="198" fill="#1c1917" font-family="sans-serif" font-size="28" font-weight="800">macOS 终端（Termi</text>
+  <text x="68" y="238" fill="#1c1917" font-family="sans-serif" font-size="28" font-weight="800">nal / Git）临时与…</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#1c1917" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#78716c" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.019</text>
+  <text x="68" y="352" fill="#c2410c" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <rect x="545" y="120" width="160" height="205" fill="#1c1917" opacity="0.12" transform="rotate(-4 625 225)"/>
+<rect x="539" y="113" width="160" height="205" fill="#431407" opacity="0.35" transform="rotate(4 625 225)"/>
+<rect x="543" y="117" width="160" height="205" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<circle cx="625" cy="203" r="28" fill="#c2410c"/>
+<rect x="577" y="251" width="96" height="10" fill="#1c1917" opacity="0.7"/>
+<rect x="593" y="271" width="64" height="8" fill="#1c1917" opacity="0.35"/>
+</svg>

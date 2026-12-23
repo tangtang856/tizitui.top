@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#fffbeb"/>
+  <rect x="28" y="28" width="744" height="394" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#b45309"/>
+  <rect x="68" y="64" width="90" height="30" fill="#b45309"/>
+  <text x="113" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">知识库</text>
+  <text x="172" y="84" fill="#78716c" font-family="monospace" font-size="13" font-weight="700">计费常识</text>
+  <text x="68" y="198" fill="#1c1917" font-family="sans-serif" font-size="28" font-weight="800">节点倍率科普：0.5x、1x</text>
+  <text x="68" y="238" fill="#1c1917" font-family="sans-serif" font-size="28" font-weight="800">、2x 的计费原理与识别方法</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#1c1917" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#78716c" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.013</text>
+  <text x="68" y="352" fill="#b45309" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <polygon points="513,375 513,204 541,127 569,325 597,176 625,270 653,109 681,296 709,290 737,286 737,375" fill="#b45309" opacity="0.22"/>
+<polyline points="513,204 541,127 569,325 597,176 625,270 653,109 681,296 709,290 737,286" fill="none" stroke="#b45309" stroke-width="4"/>
+<line x1="513" y1="225" x2="737" y2="225" stroke="#1c1917" stroke-width="1" stroke-dasharray="5 5" opacity="0.3"/>
+</svg>

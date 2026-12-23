@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#172554"/>
+  <rect x="28" y="28" width="744" height="394" fill="#1e3a8a" stroke="#eff6ff" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#60a5fa"/>
+  <rect x="68" y="64" width="112" height="30" fill="#60a5fa"/>
+  <text x="124" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">机场测评</text>
+  <text x="194" y="84" fill="#bfdbfe" font-family="monospace" font-size="13" font-weight="700">榜单 #02</text>
+  <text x="68" y="198" fill="#eff6ff" font-family="sans-serif" font-size="28" font-weight="800">暮光网络 测评与套餐观察：专</text>
+  <text x="68" y="238" fill="#eff6ff" font-family="sans-serif" font-size="28" font-weight="800">线节点 / 120 GB …</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#eff6ff" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#bfdbfe" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.014</text>
+  <text x="68" y="352" fill="#60a5fa" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <circle cx="635" cy="237" r="102" fill="none" stroke="#eff6ff" stroke-width="1.5" opacity="0.22"/>
+<circle cx="635" cy="237" r="80" fill="none" stroke="#93c5fd" stroke-width="2.5" opacity="0.45" stroke-dasharray="12 6"/>
+<circle cx="635" cy="237" r="54" fill="none" stroke="#60a5fa" stroke-width="3" opacity="0.78"/>
+<circle cx="635" cy="237" r="22" fill="#60a5fa"/>
+</svg>

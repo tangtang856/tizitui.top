@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#fdf2f8"/>
+  <rect x="28" y="28" width="744" height="394" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#be185d"/>
+  <rect x="68" y="64" width="112" height="30" fill="#be185d"/>
+  <text x="124" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="194" y="84" fill="#71717a" font-family="monospace" font-size="13" font-weight="700">线路体验</text>
+  <text x="68" y="198" fill="#18181b" font-family="sans-serif" font-size="28" font-weight="800">丢包率比带宽峰值更能决定视频</text>
+  <text x="68" y="238" fill="#18181b" font-family="sans-serif" font-size="28" font-weight="800">和通话卡不卡</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#18181b" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#71717a" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.082</text>
+  <text x="68" y="352" fill="#be185d" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <rect x="519" y="175" width="32" height="190" fill="#500724" opacity="0.36"/><rect x="563" y="227" width="32" height="138" fill="#18181b" opacity="0.68"/><rect x="607" y="139" width="32" height="226" fill="#500724" opacity="0.53"/><rect x="651" y="293" width="32" height="72" fill="#18181b" opacity="0.53"/><rect x="695" y="290" width="32" height="75" fill="#be185d" opacity="1"/><line x1="511" y1="365" x2="739" y2="365" stroke="#18181b" stroke-width="2"/>
+</svg>

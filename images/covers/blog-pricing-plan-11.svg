@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#fffbeb"/>
+  <rect x="28" y="28" width="744" height="394" fill="#ffffff" stroke="#1c1917" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#b45309"/>
+  <rect x="68" y="64" width="112" height="30" fill="#b45309"/>
+  <text x="124" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="194" y="84" fill="#78716c" font-family="monospace" font-size="13" font-weight="700">套餐分析</text>
+  <text x="68" y="198" fill="#1c1917" font-family="sans-serif" font-size="28" font-weight="800">为什么有些机场不同节点套餐价</text>
+  <text x="68" y="238" fill="#1c1917" font-family="sans-serif" font-size="28" font-weight="800">格差别很大</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#1c1917" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#78716c" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.071</text>
+  <text x="68" y="352" fill="#b45309" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <rect x="519" y="199" width="32" height="166" fill="#451a03" opacity="0.43"/><rect x="563" y="299" width="32" height="66" fill="#1c1917" opacity="0.77"/><rect x="607" y="258" width="32" height="107" fill="#451a03" opacity="0.74"/><rect x="651" y="226" width="32" height="139" fill="#1c1917" opacity="0.69"/><rect x="695" y="237" width="32" height="128" fill="#b45309" opacity="1"/><line x1="511" y1="365" x2="739" y2="365" stroke="#1c1917" stroke-width="2"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#f5f3ff"/>
+  <rect x="28" y="28" width="744" height="394" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#4338ca"/>
+  <rect x="68" y="64" width="112" height="30" fill="#4338ca"/>
+  <text x="124" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="194" y="84" fill="#64748b" font-family="monospace" font-size="13" font-weight="700">线路体验</text>
+  <text x="68" y="198" fill="#0f172a" font-family="sans-serif" font-size="28" font-weight="800">电信、联通、移动宽带在晚高峰</text>
+  <text x="68" y="238" fill="#0f172a" font-family="sans-serif" font-size="28" font-weight="800">的表现差异解析</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#0f172a" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#64748b" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.079</text>
+  <text x="68" y="352" fill="#4338ca" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <polyline points="546,85 656,109 546,133" fill="none" stroke="#4338ca" stroke-width="7" opacity="0.9"/><polyline points="544,145 654,169 544,193" fill="none" stroke="#0f172a" stroke-width="7" opacity="0.35"/><polyline points="538,205 648,229 538,253" fill="none" stroke="#4338ca" stroke-width="12" opacity="0.9"/><polyline points="539,265 649,289 539,313" fill="none" stroke="#0f172a" stroke-width="7" opacity="0.35"/><polyline points="546,325 656,349 546,373" fill="none" stroke="#4338ca" stroke-width="7" opacity="0.9"/>
+</svg>

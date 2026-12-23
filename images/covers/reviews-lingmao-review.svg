@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ecfeff"/>
+  <rect x="28" y="28" width="744" height="394" fill="#ffffff" stroke="#083344" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#0e7490"/>
+  <rect x="68" y="64" width="112" height="30" fill="#0e7490"/>
+  <text x="124" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">机场测评</text>
+  <text x="194" y="84" fill="#64748b" font-family="monospace" font-size="13" font-weight="700">榜单 #06</text>
+  <text x="68" y="198" fill="#083344" font-family="sans-serif" font-size="28" font-weight="800">灵猫 测评与套餐观察：IPL</text>
+  <text x="68" y="238" fill="#083344" font-family="sans-serif" font-size="28" font-weight="800">C / 150 GB / 月</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#083344" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#64748b" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.013</text>
+  <text x="68" y="352" fill="#0e7490" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <polygon points="513,375 513,314 541,255 569,308 597,258 625,270 653,293 681,226 709,223 737,146 737,375" fill="#0e7490" opacity="0.22"/>
+<polyline points="513,314 541,255 569,308 597,258 625,270 653,293 681,226 709,223 737,146" fill="none" stroke="#0e7490" stroke-width="4"/>
+<line x1="513" y1="225" x2="737" y2="225" stroke="#083344" stroke-width="1" stroke-dasharray="5 5" opacity="0.3"/>
+</svg>

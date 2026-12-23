@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#fdf2f8"/>
+  <rect x="28" y="28" width="744" height="394" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#be185d"/>
+  <rect x="68" y="64" width="112" height="30" fill="#be185d"/>
+  <text x="124" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">使用教程</text>
+  <text x="194" y="84" fill="#71717a" font-family="monospace" font-size="13" font-weight="700">Windows 教程</text>
+  <text x="68" y="198" fill="#18181b" font-family="sans-serif" font-size="28" font-weight="800">Clash Verge Re</text>
+  <text x="68" y="238" fill="#18181b" font-family="sans-serif" font-size="28" font-weight="800">v 开启 TUN 模式：解…</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#18181b" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#71717a" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.027</text>
+  <text x="68" y="352" fill="#be185d" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <polyline points="542,85 652,109 542,133" fill="none" stroke="#be185d" stroke-width="7" opacity="0.9"/><polyline points="531,145 641,169 531,193" fill="none" stroke="#18181b" stroke-width="7" opacity="0.35"/><polyline points="527,205 637,229 527,253" fill="none" stroke="#be185d" stroke-width="12" opacity="0.9"/><polyline points="546,265 656,289 546,313" fill="none" stroke="#18181b" stroke-width="7" opacity="0.35"/><polyline points="536,325 646,349 536,373" fill="none" stroke="#be185d" stroke-width="7" opacity="0.9"/>
+</svg>

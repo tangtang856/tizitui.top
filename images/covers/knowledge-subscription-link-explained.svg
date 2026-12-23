@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#f4f4f5"/>
+  <rect x="28" y="28" width="744" height="394" fill="#ffffff" stroke="#09090b" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#1d4ed8"/>
+  <rect x="68" y="64" width="90" height="30" fill="#1d4ed8"/>
+  <text x="113" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">知识库</text>
+  <text x="172" y="84" fill="#64748b" font-family="monospace" font-size="13" font-weight="700">客户端常识</text>
+  <text x="68" y="198" fill="#09090b" font-family="sans-serif" font-size="28" font-weight="800">机场订阅链接是什么？通用格式</text>
+  <text x="68" y="238" fill="#09090b" font-family="sans-serif" font-size="28" font-weight="800">与客户端专用格式区别</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#09090b" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#64748b" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.016</text>
+  <text x="68" y="352" fill="#1d4ed8" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <line x1="705" y1="182" x2="595" y2="198" stroke="#0f172a" stroke-width="2" opacity="0.45"/><line x1="705" y1="182" x2="600" y2="103" stroke="#09090b" stroke-width="1" opacity="0.22"/><line x1="595" y1="198" x2="600" y2="103" stroke="#0f172a" stroke-width="2" opacity="0.45"/><line x1="595" y1="198" x2="579" y2="122" stroke="#09090b" stroke-width="1" opacity="0.22"/><line x1="604" y1="351" x2="600" y2="103" stroke="#0f172a" stroke-width="2" opacity="0.45"/><line x1="604" y1="351" x2="637" y2="183" stroke="#09090b" stroke-width="1" opacity="0.22"/><line x1="600" y1="103" x2="637" y2="183" stroke="#0f172a" stroke-width="2" opacity="0.45"/><line x1="600" y1="103" x2="705" y2="182" stroke="#09090b" stroke-width="1" opacity="0.22"/><line x1="579" y1="122" x2="637" y2="183" stroke="#0f172a" stroke-width="2" opacity="0.45"/><line x1="579" y1="122" x2="595" y2="198" stroke="#09090b" stroke-width="1" opacity="0.22"/><line x1="637" y1="183" x2="595" y2="198" stroke="#0f172a" stroke-width="2" opacity="0.45"/><line x1="637" y1="183" x2="604" y2="351" stroke="#09090b" stroke-width="1" opacity="0.22"/><circle cx="705" cy="182" r="13" fill="#1d4ed8"/><circle cx="595" cy="198" r="10" fill="#09090b"/><circle cx="604" cy="351" r="11" fill="#1d4ed8"/><circle cx="600" cy="103" r="8" fill="#09090b"/><circle cx="579" cy="122" r="10" fill="#1d4ed8"/><circle cx="637" cy="183" r="8" fill="#09090b"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#eff6ff"/>
+  <rect x="28" y="28" width="744" height="394" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#1e40af"/>
+  <rect x="68" y="64" width="112" height="30" fill="#1e40af"/>
+  <text x="124" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">博客文章</text>
+  <text x="194" y="84" fill="#475569" font-family="monospace" font-size="13" font-weight="700">AI 与办公</text>
+  <text x="68" y="198" fill="#0f172a" font-family="sans-serif" font-size="28" font-weight="800">设计师下载海外素材库时如何平</text>
+  <text x="68" y="238" fill="#0f172a" font-family="sans-serif" font-size="28" font-weight="800">衡速度与流量消耗</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#0f172a" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#475569" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.010</text>
+  <text x="68" y="352" fill="#1e40af" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <rect x="517" y="81" width="216" height="18" fill="#0f172a" opacity="0.1"/>
+<rect x="517" y="81" width="51" height="18" fill="#1e3a8a" opacity="0.72"/><rect x="517" y="125" width="216" height="18" fill="#0f172a" opacity="0.1"/>
+<rect x="517" y="125" width="146" height="18" fill="#1e40af" opacity="1"/><rect x="517" y="169" width="216" height="18" fill="#0f172a" opacity="0.1"/>
+<rect x="517" y="169" width="131" height="18" fill="#1e3a8a" opacity="0.72"/><rect x="517" y="213" width="216" height="18" fill="#0f172a" opacity="0.1"/>
+<rect x="517" y="213" width="87" height="18" fill="#1e3a8a" opacity="0.72"/><rect x="517" y="257" width="216" height="18" fill="#0f172a" opacity="0.1"/>
+<rect x="517" y="257" width="89" height="18" fill="#1e40af" opacity="0.72"/><rect x="517" y="301" width="216" height="18" fill="#0f172a" opacity="0.1"/>
+<rect x="517" y="301" width="159" height="18" fill="#1e3a8a" opacity="0.72"/><rect x="517" y="345" width="216" height="18" fill="#0f172a" opacity="0.1"/>
+<rect x="517" y="345" width="91" height="18" fill="#1e3a8a" opacity="0.72"/>
+</svg>

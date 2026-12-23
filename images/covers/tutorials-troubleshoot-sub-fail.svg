@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#431407"/>
+  <rect x="28" y="28" width="744" height="394" fill="#7c2d12" stroke="#fff7ed" stroke-width="2"/>
+  <rect x="28" y="28" width="12" height="394" fill="#fb923c"/>
+  <rect x="68" y="64" width="112" height="30" fill="#fb923c"/>
+  <text x="124" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">使用教程</text>
+  <text x="194" y="84" fill="#fdba74" font-family="monospace" font-size="13" font-weight="700">规则与排查</text>
+  <text x="68" y="198" fill="#fff7ed" font-family="sans-serif" font-size="28" font-weight="800">订阅链接更新失败怎么办？五步</text>
+  <text x="68" y="238" fill="#fff7ed" font-family="sans-serif" font-size="28" font-weight="800">快速定位问题</text>
+  <line x1="68" y1="286" x2="460" y2="286" stroke="#fff7ed" stroke-width="1" opacity="0.25"/>
+  <text x="68" y="324" fill="#fdba74" font-family="monospace" font-size="14" font-weight="600">TIZITUI.TOP · NO.024</text>
+  <text x="68" y="352" fill="#fb923c" font-family="sans-serif" font-size="13" font-weight="700">梯子推荐 · 机场节点指南</text>
+  <rect x="519" y="155" width="32" height="210" fill="#fed7aa" opacity="0.36"/><rect x="563" y="266" width="32" height="99" fill="#fff7ed" opacity="0.61"/><rect x="607" y="207" width="32" height="158" fill="#fed7aa" opacity="0.49"/><rect x="651" y="253" width="32" height="112" fill="#fff7ed" opacity="0.52"/><rect x="695" y="315" width="32" height="50" fill="#fb923c" opacity="1"/><line x1="511" y1="365" x2="739" y2="365" stroke="#fff7ed" stroke-width="2"/>
+</svg>

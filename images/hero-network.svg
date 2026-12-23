@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <rect width="1200" height="680" rx="20" fill="#f0fdfa"/>
+  <g stroke="#99f6e4" stroke-width="2" fill="none">
+    <path d="M160 500 C320 340, 480 340, 620 260 S900 180, 1050 210"/>
+    <path d="M180 220 C360 220, 460 400, 660 430 S920 460, 1060 360"/>
+    <line x1="340" y1="150" x2="620" y2="260"/>
+    <line x1="620" y1="260" x2="660" y2="430"/>
+    <line x1="660" y1="430" x2="880" y2="180"/>
+  </g>
+  <g>
+    <rect x="110" y="140" width="240" height="118" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="136" y="168" width="84" height="14" rx="7" fill="#0f766e"/>
+    <rect x="136" y="196" width="180" height="10" rx="5" fill="#cbd5e1"/>
+    <rect x="136" y="218" width="140" height="10" rx="5" fill="#e2e8f0"/>
+    <text x="230" y="182" fill="#0f766e" font-family="sans-serif" font-size="14" font-weight="700"> </text>
+
+    <rect x="440" y="200" width="320" height="220" rx="16" fill="#0f172a"/>
+    <rect x="470" y="232" width="120" height="20" rx="6" fill="#14b8a6"/>
+    <text x="470" y="294" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="700">节点评估维度</text>
+    <rect x="470" y="320" width="240" height="12" rx="6" fill="#334155"/>
+    <rect x="470" y="320" width="196" height="12" rx="6" fill="#2dd4bf"/>
+    <rect x="470" y="348" width="240" height="12" rx="6" fill="#334155"/>
+    <rect x="470" y="348" width="212" height="12" rx="6" fill="#5eead4"/>
+    <rect x="470" y="376" width="240" height="12" rx="6" fill="#334155"/>
+    <rect x="470" y="376" width="172" height="12" rx="6" fill="#99f6e4"/>
+
+    <rect x="820" y="120" width="270" height="126" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="860" cy="164" r="14" fill="#0f766e"/>
+    <rect x="890" y="152" width="150" height="12" rx="6" fill="#0f172a"/>
+    <rect x="890" y="174" width="110" height="10" rx="5" fill="#94a3b8"/>
+    <rect x="846" y="206" width="216" height="12" rx="6" fill="#ccfbf1"/>
+
+    <rect x="820" y="330" width="270" height="160" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="848" y="362" width="110" height="14" rx="7" fill="#1d4ed8"/>
+    <rect x="848" y="394" width="210" height="10" rx="5" fill="#cbd5e1"/>
+    <rect x="848" y="418" width="180" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="848" y="446" width="120" height="22" rx="6" fill="#eff6ff"/>
+
+    <rect x="140" y="430" width="250" height="130" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="168" y="462" width="90" height="14" rx="7" fill="#0f766e"/>
+    <rect x="168" y="492" width="190" height="10" rx="5" fill="#cbd5e1"/>
+    <rect x="168" y="516" width="155" height="10" rx="5" fill="#e2e8f0"/>
+  </g>
+</svg>
